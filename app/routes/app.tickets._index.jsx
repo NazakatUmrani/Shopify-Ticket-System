@@ -18,7 +18,7 @@ export default function TicketsList() {
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
         <h1>Tickets</h1>
         <Link to="new">
-          <button>Create Ticket</button>
+          <s-button variant="primary" >Create Ticket</s-button>
         </Link>
       </div>
       <TicketTable tickets={tickets} />
